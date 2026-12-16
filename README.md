@@ -45,21 +45,21 @@ GitHub slow or blocked where you are? Your tester page at thelostclaim.com has a
 
 ## 3. Unzip
 
-The game comes in parts, so you need **[7-Zip](https://www.7-zip.org/)** (free). Windows' own zip tool **can't** join the parts and gives you a broken game.
+The game comes in parts, so you need **[WinRAR](https://www.win-rar.com/download.html)** (free). Windows' own zip tool **can't** join the parts and gives you a broken game.
 
-1. Install 7-Zip.
-2. Right-click **`TheLostClaim_Playtest39.zip.001`** > **7-Zip** > **Extract files...** (on Windows 11, click **Show more options** first).
-3. Pick a folder like **`C:\Games\TheLostClaim`** and click **OK**. 7-Zip joins all the parts by itself.
+1. Install WinRAR. It may pop up a box asking you to buy it: just close it. **You do NOT need to pay anything.**
+2. Right-click **`TheLostClaim_Playtest39.zip.001`** > **WinRAR** > **Extract files...** (on Windows 11, click **Show more options** first).
+3. Pick a folder like **`C:\Games\TheLostClaim`** and click **OK**. WinRAR joins all the parts by itself.
 
 Don't unzip to the **Desktop** or a **OneDrive** folder. OneDrive can lock or remove game files while it syncs.
 
-*Got the one-file `.zip` from the mirror?* Right-click it > **Extract All...**. You don't need 7-Zip for that one.
+*Got the one-file `.zip` from the mirror?* Right-click it > **Extract All...**. You don't need WinRAR for that one.
 
-**7-Zip shows an error?** (*"Unexpected end of data"*, *"Can not open the file as archive"*, *"Missing volume"* or *"CRC failed"*) One of the parts is missing or didn't finish downloading:
+**WinRAR shows an error?** (*"Unexpected end of archive"*, *"The archive is either in unknown format or damaged"*, *"Cannot find volume"* or *"Checksum error"*) One of the parts is missing or didn't finish downloading:
 
 - All five parts must be in the **same folder**, named exactly `TheLostClaim_Playtest39.zip.001` to `.005`. Downloaded a part twice? Your browser saves the second copy with **(1)** in its name. Delete the extra copies so there's one of each with the exact name.
 - Check the sizes (right-click the file > **Properties** > *Size*): `.001` to `.004` are **1,992,294,400 bytes** each, `.005` is **462,676,486 bytes**. A part that's smaller didn't finish: download just that part again.
-- Or skip 7-Zip: get the one-file `.zip` from your tester page and right-click it > **Extract All...**.
+- Or skip WinRAR: get the one-file `.zip` from your tester page and right-click it > **Extract All...**.
 
 When it's done, your game folder looks like this:
 
@@ -124,9 +124,9 @@ These are the default keys. Press **`\`** (backslash) in the game to see the con
 
 | What happens | What to do |
 |---|---|
-| 7-Zip error while unzipping (*"Unexpected end of data"*, *"Can not open the file as archive"*, *"Missing volume"*) | A part is missing or didn't finish downloading. See [the 7-Zip fix list](#3-unzip), or use the one-file `.zip` from your tester page with **Extract All...**. |
+| WinRAR error while unzipping (*"Unexpected end of archive"*, *"Checksum error"*, *"Cannot find volume"*) | A part is missing or didn't finish downloading. See [the WinRAR fix list](#3-unzip), or use the one-file `.zip` from your tester page with **Extract All...**. |
 | *"Windows cannot find 'Windows\TheLostClaim.exe'"* | Don't type the path. Open the game folder > **Windows** and double-click **TheLostClaim.exe** (see [step 4](#4-start-the-game)). |
-| Game closes straight away, or *"ICU data directory was not discovered"* | The game wasn't fully unzipped, or it was started from inside the zip. Delete the game folder and unzip the **.001** again with **7-Zip**, with all parts in the same folder. |
+| Game closes straight away, or *"ICU data directory was not discovered"* | The game wasn't fully unzipped, or it was started from inside the zip. Delete the game folder and unzip the **.001** again with **WinRAR**, with all parts in the same folder. |
 | *"VCRUNTIME140.dll was not found"* or another missing `.dll` | Install the [Microsoft Visual C++ Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe), restart the PC and try again. |
 | *DirectX 12* or *shader model* error | Update your graphics driver (NVIDIA App, AMD Adrenalin or Intel) and run Windows Update. Some old or built-in laptop graphics can't run DirectX 12. |
 | Antivirus removed or blocked the exe | Restore it from the antivirus quarantine and add the game folder as an exclusion. Only do this for the game you downloaded from here or from your tester page. |
