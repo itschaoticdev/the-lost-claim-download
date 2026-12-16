@@ -134,6 +134,9 @@ These are the default keys. Press **`\`** (backslash) in the game to see the con
 - **Discord:** **[discord.thelostclaim.com](https://discord.thelostclaim.com)**. Open a ticket in **#tickets** for help, or talk to other testers.
 - **Website:** [thelostclaim.com](https://thelostclaim.com)
 
-The playtest build is locked to tester keys. Please don't share your key or re-upload the game.
+## 10. Legal
 
-© BreakNeck LLC. All rights reserved.
+The playtest build is locked to tester keys, its files are encrypted and signed, and each build stops working when its playtest ends.
+Don't share your key, re-upload the game or try to unpack it. The full terms are in [LICENSE](LICENSE) and in the tester agreement you signed.
+
+© 2026 BreakNeck LLC. All rights reserved. The Lost Claim™ is a trademark of BreakNeck LLC. This is not open source: no licence is granted to copy, share, modify or reverse engineer any part of it.
