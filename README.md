@@ -55,6 +55,12 @@ Don't unzip to the **Desktop** or a **OneDrive** folder. OneDrive can lock or re
 
 *Got the one-file `.zip` from the mirror?* Right-click it > **Extract All...**. You don't need 7-Zip for that one.
 
+**7-Zip shows an error?** (*"Unexpected end of data"*, *"Can not open the file as archive"*, *"Missing volume"* or *"CRC failed"*) One of the parts is missing or didn't finish downloading:
+
+- All five parts must be in the **same folder**, named exactly `TheLostClaim_Playtest39.zip.001` to `.005`. Downloaded a part twice? Your browser saves the second copy with **(1)** in its name. Delete the extra copies so there's one of each with the exact name.
+- Check the sizes (right-click the file > **Properties** > *Size*): `.001` to `.004` are **1,992,294,400 bytes** each, `.005` is **462,676,486 bytes**. A part that's smaller didn't finish: download just that part again.
+- Or skip 7-Zip: get the one-file `.zip` from your tester page and right-click it > **Extract All...**.
+
 When it's done, your game folder looks like this:
 
 ```
@@ -118,6 +124,7 @@ These are the default keys. Press **`\`** (backslash) in the game to see the con
 
 | What happens | What to do |
 |---|---|
+| 7-Zip error while unzipping (*"Unexpected end of data"*, *"Can not open the file as archive"*, *"Missing volume"*) | A part is missing or didn't finish downloading. See [the 7-Zip fix list](#3-unzip), or use the one-file `.zip` from your tester page with **Extract All...**. |
 | *"Windows cannot find 'Windows\TheLostClaim.exe'"* | Don't type the path. Open the game folder > **Windows** and double-click **TheLostClaim.exe** (see [step 4](#4-start-the-game)). |
 | Game closes straight away, or *"ICU data directory was not discovered"* | The game wasn't fully unzipped, or it was started from inside the zip. Delete the game folder and unzip the **.001** again with **7-Zip**, with all parts in the same folder. |
 | *"VCRUNTIME140.dll was not found"* or another missing `.dll` | Install the [Microsoft Visual C++ Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe), restart the PC and try again. |
@@ -134,9 +141,6 @@ These are the default keys. Press **`\`** (backslash) in the game to see the con
 - **Discord:** **[discord.thelostclaim.com](https://discord.thelostclaim.com)**. Open a ticket in **#tickets** for help, or talk to other testers.
 - **Website:** [thelostclaim.com](https://thelostclaim.com)
 
-## 10. Legal
+The playtest build is locked to tester keys. Please don't share your key or re-upload the game.
 
-The playtest build is locked to tester keys, its files are encrypted and signed, and each build stops working when its playtest ends.
-Don't share your key, re-upload the game or try to unpack it. The full terms are in [LICENSE](LICENSE) and in the tester agreement you signed.
-
-© 2026 BreakNeck LLC. All rights reserved. The Lost Claim™ is a trademark of BreakNeck LLC. This is not open source: no licence is granted to copy, share, modify or reverse engineer any part of it.
+© BreakNeck LLC. All rights reserved.
