@@ -1,10 +1,10 @@
 # The Lost Claim — Playtest Download
 
-This is the download page for the **The Lost Claim** playtest. There is no source code here, only the game files.
+This is the install and help guide for the **The Lost Claim** playtest. There is no source code or game files here: the game downloads from thelostclaim.com with your tester key.
 
 > **You need a tester key to play.** Sign up at **[thelostclaim.com/playtest](https://thelostclaim.com/playtest)**. Your key is on your tester page.
 
-### ⬇️ [Download the latest playtest](https://github.com/itschaoticdev/the-lost-claim-download/releases/latest)
+### ⬇️ [Download the latest playtest](https://thelostclaim.com/api/playtest/download)
 
 ---
 
@@ -30,36 +30,27 @@ This is the download page for the **The Lost Claim** playtest. There is no sourc
 | Processor | 6 cores |
 | Memory (RAM) | 16 GB |
 | Graphics card | 6 GB of video memory, DirectX 12 |
-| Free disk space | About **18 GB**: 8.4 GB for the download plus 8.8 GB for the game. You can delete the download once the game is unzipped. |
+| Free disk space | About **18 GB**: 9 GB for the download plus about the same again for the game. You can delete the download once the game is unzipped. |
 | Other | Steam running, only if you want to play co-op |
 
 The game runs on PCs below this, but it may be slow or close while the map loads.
 
 ## 2. Download
 
-1. Open the **[latest release](https://github.com/itschaoticdev/the-lost-claim-download/releases/latest)**.
-2. Under **Assets**, download **every part**: `TheLostClaim_Playtest39.zip.001`, `.002`, `.003`, `.004` and `.005`.
-3. Put all the parts **in the same folder**, for example `Downloads`.
-
-GitHub slow or blocked where you are? Your tester page at thelostclaim.com has a slower mirror that gives you the whole game as **one** `.zip` file.
+1. Open the **[download page](https://thelostclaim.com/api/playtest/download)** (the **Download the game** button on your tester page goes there too).
+2. Type your **tester key** and click **Download**.
+3. You get **one** `.zip` file of about 9 GB. Let it finish before you open it.
 
 ## 3. Unzip
 
-The game comes in parts, so you need **[WinRAR](https://www.win-rar.com/download.html)** (free). Windows' own zip tool **can't** join the parts and gives you a broken game.
+No WinRAR or 7-Zip needed: Windows unzips this file by itself.
 
-1. Install WinRAR. It may pop up a box asking you to buy it: just close it. **You do NOT need to pay anything.**
-2. Right-click **`TheLostClaim_Playtest39.zip.001`** > **WinRAR** > **Extract files...** (on Windows 11, click **Show more options** first).
-3. Pick a folder like **`C:\Games\TheLostClaim`** and click **OK**. WinRAR joins all the parts by itself.
+1. Right-click the `.zip` > **Extract All...**
+2. Pick a folder like **`C:\Games\TheLostClaim`** and click **Extract**.
 
 Don't unzip to the **Desktop** or a **OneDrive** folder. OneDrive can lock or remove game files while it syncs.
 
-*Got the one-file `.zip` from the mirror?* Right-click it > **Extract All...**. You don't need WinRAR for that one.
-
-**WinRAR shows an error?** (*"Unexpected end of archive"*, *"The archive is either in unknown format or damaged"*, *"Cannot find volume"* or *"Checksum error"*) One of the parts is missing or didn't finish downloading:
-
-- All five parts must be in the **same folder**, named exactly `TheLostClaim_Playtest39.zip.001` to `.005`. Downloaded a part twice? Your browser saves the second copy with **(1)** in its name. Delete the extra copies so there's one of each with the exact name.
-- Check the sizes (right-click the file > **Properties** > *Size*): `.001` to `.004` are **1,992,294,400 bytes** each, `.005` is **462,676,486 bytes**. A part that's smaller didn't finish: download just that part again.
-- Or skip WinRAR: get the one-file `.zip` from your tester page and right-click it > **Extract All...**.
+**Extract All says the file is damaged or empty?** The download didn't finish. Download it again from the [download page](https://thelostclaim.com/api/playtest/download) and let it finish (it's about 9 GB).
 
 When it's done, your game folder looks like this:
 
@@ -124,9 +115,9 @@ These are the default keys. Press **`\`** (backslash) in the game to see the con
 
 | What happens | What to do |
 |---|---|
-| WinRAR error while unzipping (*"Unexpected end of archive"*, *"Checksum error"*, *"Cannot find volume"*) | A part is missing or didn't finish downloading. See [the WinRAR fix list](#3-unzip), or use the one-file `.zip` from your tester page with **Extract All...**. |
+| *Extract All* says the file is damaged, or the download page says your key is unknown | The download didn't finish: get it again and let it finish. Unknown key: copy the whole key from your tester page (`GO-XXXX-XXXX-XXXX`). |
 | *"Windows cannot find 'Windows\TheLostClaim.exe'"* | Don't type the path. Open the game folder > **Windows** and double-click **TheLostClaim.exe** (see [step 4](#4-start-the-game)). |
-| Game closes straight away, or *"ICU data directory was not discovered"* | The game wasn't fully unzipped, or it was started from inside the zip. Delete the game folder and unzip the **.001** again with **WinRAR**, with all parts in the same folder. |
+| Game closes straight away, or *"ICU data directory was not discovered"* | The game wasn't fully unzipped, or it was started from inside the zip. Delete the game folder, right-click the `.zip` > **Extract All...** again, and start the exe from the unzipped **Windows** folder. |
 | *"VCRUNTIME140.dll was not found"* or another missing `.dll` | Install the [Microsoft Visual C++ Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe), restart the PC and try again. |
 | *DirectX 12* or *shader model* error | Update your graphics driver (NVIDIA App, AMD Adrenalin or Intel) and run Windows Update. Some old or built-in laptop graphics can't run DirectX 12. |
 | Antivirus removed or blocked the exe | Restore it from the antivirus quarantine and add the game folder as an exclusion. Only do this for the game you downloaded from here or from your tester page. |
