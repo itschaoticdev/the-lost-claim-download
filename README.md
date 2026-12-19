@@ -73,7 +73,7 @@ C:\Games\TheLostClaim\
 
 **Desktop shortcut:** right-click `TheLostClaim.exe` > **Show more options** > **Send to** > **Desktop (create shortcut)**. Don't move or copy the exe itself out of the folder, because it can't run without the files next to it.
 
-**"Windows protected your PC"?** Click **More info** > **Run anyway**. Windows shows this for new programs that not many people have downloaded yet.
+The game is **code-signed** (publisher: Kodian Anderson). If Windows still shows **"Windows protected your PC"** (it does that for a new publisher until enough people have run it), click **More info**, check that the publisher says **Kodian Anderson**, then **Run anyway**. Publisher **"Unknown"** means it is not our file: delete it and download again from your tester page.
 
 ## 5. Updates and keeping your claim
 
