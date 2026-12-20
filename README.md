@@ -57,8 +57,7 @@ When it's done, your game folder looks like this:
 ```
 C:\Games\TheLostClaim\
 └── Windows\
-    ├── TheLostClaim.exe      <- start the game with this one
-    ├── TheLostClaimGame.exe
+    ├── TheLostClaim.exe      <- the ONLY exe: start the game with this one (it updates itself first)
     └── TheLostClaim\         (game data, don't move or rename)
 ```
 
